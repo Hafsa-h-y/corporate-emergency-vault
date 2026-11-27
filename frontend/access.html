@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergency Access - Emergency Vault</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>🔐 Emergency Access</h1><div><span id="who" class="small"></span> <button class="secondary" id="logout">Log out</button></div></header>
+<main>
+  <div class="card">
+    <h2>Board member share submission</h2>
+    <p class="small" id="info">Checking vault...</p>
+    <div class="dots" id="dots"></div>
+    <p id="count" class="small"></p>
+    <label for="share">Paste your personal share</label>
+    <textarea id="share" placeholder="1-0a1b2c...-9f8e7d6c" spellcheck="false" autocomplete="off"></textarea>
+    <button id="submit">Submit my share</button>
+    <button class="secondary" id="reset">Cancel / reset request</button>
+    <div id="msg" class="msg"></div>
+  </div>
+  <div class="card hidden" id="vaultcard">
+    <h2>🔓 Vault unlocked</h2>
+    <p class="small" id="who-opened"></p>
+    <div class="vault" id="vaulttext"></div>
+    <p class="small">The master key and all submitted shares have been wiped from server memory.</p>
+  </div>
+</main>
+<script src="js/script.js"></script><script src="js/access.js"></script>
+</body></html>

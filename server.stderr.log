@@ -1,0 +1,37 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [24/Nov/2026 17:27:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:27:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:27:54] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:27:54] "GET /js/script.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:27:54] "GET /js/login.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:27:54] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /access.html HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /js/script.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /js/access.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:44] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:49] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:49] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:54] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:54] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:59] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:28:59] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:04] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:04] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:09] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:09] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:13] "POST /api/access/submit HTTP/1.1" 409 -
+127.0.0.1 - - [24/Nov/2026 17:29:14] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:14] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:19] "GET /api/vault/info HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:19] "GET /api/access/status HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:20] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:20] "GET /js/script.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:20] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 17:29:20] "GET /js/login.js HTTP/1.1" 200 -

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Dashboard - Emergency Vault</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>🔐 Admin Dashboard</h1><div><span id="who" class="small"></span> <button class="secondary" id="logout">Log out</button></div></header>
+<main>
+  <div class="card">
+    <h2>1. Create vault &amp; generate shares (threshold 3 of 5)</h2>
+    <p class="small">Generates a random 256-bit master key, encrypts the document below with AES-256-GCM, splits the key into 5 Shamir shares, then <b>discards the key</b>. Shares are shown <b>once</b> and are never stored on the server. Re-creating the vault invalidates all old shares.</p>
+    <label for="doc">Vault contents (dummy data only &ndash; leave blank for the default sample)</label>
+    <textarea id="doc" maxlength="5000"></textarea>
+    <button id="init">Generate master key &amp; shares</button>
+    <div id="initmsg" class="msg"></div>
+  </div>
+  <div class="card hidden" id="sharecard">
+    <h2>2. Share distribution</h2>
+    <p class="small">Give each share to its board member through a secure channel (in person, password manager, encrypted message). Download each one separately, then clear this page. Share N can only be used by member N.</p>
+    <div id="shares"></div>
+    <button class="danger" id="clear">I have distributed the shares &ndash; clear them from this page</button>
+  </div>
+  <div class="card">
+    <h2>3. Security testing</h2>
+    <p class="small">Runs the attack experiments (insufficient, duplicate, invalid, forged and tampered inputs) against a throw-away demo key.</p>
+    <button id="runtests">Run security experiments</button>
+    <div id="testsum" class="msg"></div>
+    <table id="tests" class="hidden"><thead><tr><th>Experiment</th><th>Expected</th><th>Actual</th><th>Detail</th><th>Result</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="card">
+    <h2>4. Audit log</h2>
+    <button class="secondary" id="loadlogs">Refresh log</button>
+    <table id="logs" class="hidden"><thead><tr><th>Time (UTC)</th><th>User</th><th>Event</th><th>Detail</th></tr></thead><tbody></tbody></table>
+  </div>
+</main>
+<script src="js/script.js"></script><script src="js/admin.js"></script>
+</body></html>

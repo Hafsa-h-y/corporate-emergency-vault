@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: corporate-emergency-vault
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    # ONE worker is required: pending shares live in process memory.
+    startCommand: gunicorn --chdir backend --workers 1 --threads 4 app:app
+    envVars:
+      - key: PRODUCTION
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: MEMBER1_PASSWORD
+        sync: false
+      - key: MEMBER2_PASSWORD
+        sync: false
+      - key: MEMBER3_PASSWORD
+        sync: false
+      - key: MEMBER4_PASSWORD
+        sync: false
+      - key: MEMBER5_PASSWORD
+        sync: false

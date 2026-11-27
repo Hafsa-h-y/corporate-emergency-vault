@@ -1,0 +1,31 @@
+:root{--bg:#0f172a;--card:#1e293b;--line:#334155;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#22c55e;--bad:#ef4444;--warn:#f59e0b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:#020617;border-bottom:1px solid var(--line)}
+header h1{font-size:1.05rem;margin:0}
+main{max-width:980px;margin:24px auto;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:20px}
+h2{margin-top:0;font-size:1.15rem}
+label{display:block;margin:10px 0 4px;color:var(--muted);font-size:.9rem}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:#0b1220;color:var(--text);font-family:inherit}
+textarea{font-family:ui-monospace,Consolas,monospace;font-size:.8rem;min-height:90px}
+button{background:var(--accent);color:#04202e;border:0;padding:10px 16px;border-radius:8px;font-weight:600;cursor:pointer;margin-top:12px}
+button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+button.danger{background:var(--bad);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+.msg{margin-top:12px;padding:10px 12px;border-radius:8px;display:none}
+.msg.ok{display:block;background:#052e16;border:1px solid var(--ok)}
+.msg.err{display:block;background:#450a0a;border:1px solid var(--bad)}
+.msg.warn{display:block;background:#422006;border:1px solid var(--warn)}
+.share{background:#0b1220;border:1px solid var(--line);border-radius:8px;padding:10px;margin:8px 0;word-break:break-all;font-family:ui-monospace,Consolas,monospace;font-size:.72rem}
+.share b{font-family:system-ui;font-size:.9rem;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.pass{color:var(--ok);font-weight:700}.fail{color:var(--bad);font-weight:700}
+.dots{display:flex;gap:10px;margin:14px 0}
+.dot{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700}
+.dot.on{background:var(--ok);border-color:var(--ok);color:#04200f}
+.vault{background:#052e16;border:1px solid var(--ok);padding:16px;border-radius:10px;white-space:pre-wrap}
+nav a{color:var(--accent);margin-right:14px;text-decoration:none}
+.small{font-size:.82rem;color:var(--muted)}
+.hidden{display:none}
