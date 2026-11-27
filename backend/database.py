@@ -4,7 +4,13 @@ import os
 import sqlite3
 from datetime import datetime, timezone
 
-DB_PATH = os.environ.get("VAULT_DB", os.path.join(os.path.dirname(__file__), "vault.db"))
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/vault.db"
+else:
+    DB_PATH = os.environ.get(
+        "VAULT_DB",
+        os.path.join(os.path.dirname(__file__), "vault.db")
+    )
 
 
 def get_conn():
